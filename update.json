@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/LeonardoOliveiraRosaDev/lelecao-iptv-releases/releases/download/v1.0.0/LeLeCao_IPTV_v1.0.0.apk",
-  "sha256": "f99e87e9082a46b7c35433c103f0c1fc707b7dc2e0bf95a1e9d1c10126d1f01e",
-  "notes": "Primeira versão do LeLeCao IPTV."
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/LeonardoOliveiraRosaDev/lelecao-iptv-releases/releases/download/v1.1.0/LeLeCao_IPTV_v1.1.0.apk",
+  "sha256": "cc896f0e8122032754c9348793f794781de3aae4d3a694a0b3ef63f8ec11d4ad",
+  "notes": "Listas oficiais sincronizadas, área administrativa com login e contas, diagnóstico de conexão e melhoria da verificação de atualização."
 }
